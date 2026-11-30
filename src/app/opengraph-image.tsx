@@ -5,14 +5,16 @@ export const alt =
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
+// Partis actifs (voir PARTY_COLORS dans src/lib/constants.ts) : à tenir à jour avec le champ de candidats.
 const PARTIES = [
-  { tag: "LFI", color: "#cc2443" },
-  { tag: "EELV", color: "#00c000" },
-  { tag: "PS", color: "#ff8080" },
-  { tag: "REN", color: "#ffeb00" },
-  { tag: "LR", color: "#0066cc" },
-  { tag: "RN", color: "#0d378a" },
-  { tag: "REC", color: "#8b5cf6" },
+  { tag: "LFI", color: "#CC2443" },
+  { tag: "PS", color: "#FF6B9D" },
+  { tag: "REN", color: "#FFD600" },
+  { tag: "HOR", color: "#E07B39" },
+  { tag: "DVD", color: "#7B5EA7" },
+  { tag: "LR", color: "#0066CC" },
+  { tag: "RN", color: "#002395" },
+  { tag: "REC", color: "#2D2D5E" },
 ];
 
 export default function OGImage() {

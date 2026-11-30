@@ -40,11 +40,12 @@ export default withSerwist({
             key: "Content-Security-Policy",
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+              // Google Analytics (chargé seulement après consentement, cf. AnalyticsWrapper)
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com",
               "style-src 'self' 'unsafe-inline'",
-              "img-src 'self' https://gqaymlbxwlvxcvbunuxp.supabase.co data: blob:",
+              "img-src 'self' https://gqaymlbxwlvxcvbunuxp.supabase.co https://*.google-analytics.com https://*.googletagmanager.com data: blob:",
               "font-src 'self'",
-              "connect-src 'self' https://gqaymlbxwlvxcvbunuxp.supabase.co",
+              "connect-src 'self' https://gqaymlbxwlvxcvbunuxp.supabase.co https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
               "frame-ancestors 'none'",
               "base-uri 'self'",
               "form-action 'self'",

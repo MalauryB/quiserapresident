@@ -554,13 +554,14 @@ export default function SimulationPage() {
 
   return (
     <div className="flex flex-col lg:h-[calc(100vh-80px)]">
+      <h1 className="sr-only">Simulateur de l&rsquo;&eacute;lection pr&eacute;sidentielle 2027</h1>
       {/* Mobile: titre + StepIndicator horizontal */}
       <div className="px-4 pt-4 pb-4 sm:px-6 lg:hidden">
         <div className="mb-4 flex items-center justify-between">
           <div>
-            <h1 className="text-sm font-bold text-primary-dark">
+            <h2 className="text-sm font-bold text-primary-dark">
               {step < WIZARD_STEPS.length ? "Configurer la simulation" : "R\u00e9capitulatif"}
-            </h1>
+            </h2>
             <p className="mt-0.5 text-xs text-gray-600">{stepSubtitles[step]}</p>
           </div>
           {step < WIZARD_STEPS.length && <GuideButton onClick={openGuide} />}
@@ -591,9 +592,9 @@ export default function SimulationPage() {
         {/* Sidebar droite — desktop only */}
         <aside className="hidden w-72 shrink-0 flex-col px-6 py-5 lg:flex">
           <div className="flex-1">
-            <h1 className="text-sm font-bold text-primary-dark">
+            <h2 className="text-sm font-bold text-primary-dark">
               {step < WIZARD_STEPS.length ? "Configurer la simulation" : "R\u00e9capitulatif"}
-            </h1>
+            </h2>
             <p className="mt-0.5 min-h-[2rem] text-xs text-gray-600">{stepSubtitles[step]}</p>
             <div className="mt-2 min-h-[28px]">
               {step < WIZARD_STEPS.length && <GuideButton onClick={openGuide} />}

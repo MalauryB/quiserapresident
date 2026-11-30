@@ -7,8 +7,9 @@ import { AnalyticsWrapper } from "@/app/components/AnalyticsWrapper";
 import { CookieConsent } from "@/app/components/ui/CookieConsent";
 import { SimulationProvider } from "@/lib/simulation-context";
 
-const SITE_URL = "https://www.quiserapresident.fr";
-const APP_NAME = "Qui pour l\u2019\u00c9lys\u00e9e\u202f?";
+import { SITE_URL, APP_NAME } from "@/lib/seo";
+
+const HOME_TITLE = "Qui sera pr\u00e9sident en 2027\u202f? Simulateur de l\u2019\u00e9lection pr\u00e9sidentielle";
 const APP_DESCRIPTION =
   "Simulez l\u2019\u00e9lection pr\u00e9sidentielle 2027 gr\u00e2ce \u00e0 notre mod\u00e8le de simulation interactif. Probabilit\u00e9s, trajectoires et sc\u00e9narios de second tour.";
 
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: APP_NAME,
   title: {
-    default: APP_NAME,
+    default: HOME_TITLE,
     template: `%s | ${APP_NAME}`,
   },
   description: APP_DESCRIPTION,
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
     "Monte Carlo élection",
     "probabilités présidentielle",
   ],
-  authors: [{ name: "quiserapresident.fr", url: "https://quiserapresident.fr.fr" }],
+  authors: [{ name: "quiserapresident.fr", url: "https://www.quiserapresident.fr" }],
   creator: "quiserapresident.fr",
   appleWebApp: {
     capable: true,
@@ -44,19 +45,16 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: SITE_URL,
     siteName: APP_NAME,
-    title: {
-      default: APP_NAME,
-      template: `%s | ${APP_NAME}`,
-    },
+    title: HOME_TITLE,
     description: APP_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: APP_NAME,
+    title: HOME_TITLE,
     description: APP_DESCRIPTION,
   },
   alternates: {
-    canonical: SITE_URL,
+    canonical: "/",
   },
 };
 
@@ -85,7 +83,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               author: {
                 "@type": "Organization",
                 name: "quiserapresident.fr",
-                url: "https://quiserapresident.fr.fr",
+                url: "https://www.quiserapresident.fr",
               },
               offers: {
                 "@type": "Offer",
